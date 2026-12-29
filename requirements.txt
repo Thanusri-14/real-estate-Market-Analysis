@@ -1,0 +1,2 @@
+# This is a Power BI Desktop project; no Python packages are required.
+# Install Microsoft Power BI Desktop to open the .pbix report.
